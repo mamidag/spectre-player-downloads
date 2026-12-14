@@ -10,10 +10,10 @@
 
 | Platform | Package | Installation |
 | --- | --- | --- |
-| Samsung Tizen 5.5+ | [Signed WGT 0.1.9](https://github.com/mamidag/spectre-player-downloads/releases/download/tizen-v0.1.9/SpectrePlayer-0.1.9.wgt) · [Panel WGT](https://panel.spectreplayers.com/tizen) | Enable Developer Mode and select the downloaded file in [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung#readme). |
+| Samsung Tizen 5.5+ | [Signed WGT 0.1.12](https://github.com/mamidag/spectre-player-downloads/releases/download/tizen-v0.1.12/SpectrePlayer-0.1.12.wgt) · [Panel WGT](https://panel.spectreplayers.com/tizen) | Enable Developer Mode and select the downloaded file in [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung#readme). |
 | LG webOS 7.4+ | [Homebrew IPK 0.1.11](https://github.com/mamidag/spectre-player-downloads/releases/download/webos-v0.1.11/com.spectreplayers.tv_0.1.11_all.ipk) · [Panel IPK](https://panel.spectreplayers.com/webos) | Enable [Developer Mode](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app) and install the file with [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop). Renew the developer session before it expires. |
 
-The [Apps2Samsung submission](https://github.com/Apps2Samsung/tizen-community-packages/pull/414) uses releases with the `tizen-v` tag prefix. The [Homebrew manifest](webos/webos.json) tracks the webOS community release. The panel may serve an earlier version.
+The [Apps2Samsung catalog](https://github.com/Apps2Samsung/tizen-community-packages#readme) tracks releases with the `tizen-v` tag prefix. The signed WGT above is available immediately. The catalog updates on its own schedule. The [Homebrew manifest](webos/webos.json) tracks the webOS community release. The panel may serve an earlier version.
 For manual updates, install the new IPK over the existing community edition. [Check the Homebrew catalog submission](https://github.com/webosbrew/apps-repo/pull/404).
 The webOS community edition uses `com.spectreplayers.tv` and installs separately from the LG store edition.
 The player is free. Bring your own authorized TV service. The local demo uses sample clips.
