@@ -11,14 +11,15 @@
 | Platform | Package | Installation |
 | --- | --- | --- |
 | Samsung Tizen 5.5+ | [Download WGT](https://panel.spectreplayers.com/tizen) | Enable Developer Mode and select the downloaded file in [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung#readme). |
-| LG webOS 7.4+ recommended | [Download IPK](https://panel.spectreplayers.com/webos) | Enable [Developer Mode](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app) and install the file with [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop). Renew the developer session before it expires. |
+| LG webOS 7.4+ | [Homebrew IPK 0.1.9](https://github.com/mamidag/spectre-player-downloads/releases/download/webos-v0.1.9/com.spectreplayers.tv_0.1.9_all.ipk) · [Panel IPK](https://panel.spectreplayers.com/webos) | Enable [Developer Mode](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app) and install the file with [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop). Renew the developer session before it expires. |
 
-These links always point to the current packages. To update manually, download the new file and install it again.
+The [Homebrew manifest](webos/webos.json) tracks the community release. The panel may serve an earlier version.
+For manual updates, install the new IPK over the existing community edition. [Check the Homebrew catalog submission](https://github.com/webosbrew/apps-repo/pull/404).
 The webOS community edition uses `com.spectreplayers.tv` and installs separately from the LG store edition.
 The player is free. Bring your own authorized TV service. The local demo uses sample clips.
 The webOS package includes legacy files, but compatibility with webOS 5 and 6 has not been confirmed on a physical TV.
 
-Oynatıcı ücretsizdir. Yayın hizmetinizi kendiniz sağlarsınız. Bu bağlantılar her zaman güncel paketi indirir. Yeni bir sürüm çıktığında aynı bağlantıdan indirip tekrar kurabilirsiniz.
+Oynatıcı ücretsizdir. Yayın hizmetinizi kendiniz sağlarsınız. Panelde daha eski bir sürüm bulunabilir. Elle güncellemek için yukarıdaki Homebrew IPK dosyasını mevcut topluluk sürümünün üzerine kurun.
 LG topluluk sürümü ayrı kurulur. Geliştirici oturumunu süresi dolmadan uzatın.
 
 ## VIDAA
