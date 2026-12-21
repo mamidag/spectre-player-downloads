@@ -2,13 +2,13 @@
   "id": "com.spectreplayers.tv",
   "title": "Spectre Player",
   "type": "web",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "appDescription": "A general-purpose TV player for your own legal IPTV/VOD lists.",
   "iconUri": "https://raw.githubusercontent.com/mamidag/spectre-player-downloads/main/webos/webos.png",
   "rootRequired": false,
-  "ipkUrl": "https://github.com/mamidag/spectre-player-downloads/releases/download/webos-v0.1.15/com.spectreplayers.tv_0.1.15_all.ipk",
-  "ipkSize": 7767584,
+  "ipkUrl": "https://github.com/mamidag/spectre-player-downloads/releases/download/webos-v0.1.16/com.spectreplayers.tv_0.1.16_all.ipk",
+  "ipkSize": 7764494,
   "ipkHash": {
-    "sha256": "3a792d0a9b23cd7db82c5947909573fa1fc08fe8a2a89a0c5f32b04a6c6a3295"
+    "sha256": "2d818a6558ce9dad8911b7c840026633f0fa964c5e247331c296392fdaf83d49"
   }
 }
